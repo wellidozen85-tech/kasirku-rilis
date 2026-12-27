@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplikasi kasir toko, resto, dan laundry | PT. Karya Solusi Digital</title>
+<meta name="description" content="KasirKu, KasirKu Resto, dan LaundryKu: aplikasi kasir Android untuk HP dan tablet. Unduh dan coba gratis 7 hari.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="gambar/logo-pt.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101b2d;--mute:#526075;--line:#dbe2ec;--pt:#0a3a86}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+.w{max-width:1180px;margin:0 auto;padding-left:20px;padding-right:20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;line-height:1.2;color:var(--pt)}.logo img{width:49px;height:34px}
+header a{color:var(--ink);text-underline-offset:4px;padding:10px 0;white-space:nowrap}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.07;letter-spacing:-.03em;font-weight:800;margin:32px 0 16px;max-width:17ch;text-wrap:balance}
+.lead{color:var(--mute);font-size:19px;max-width:50ch;margin:0 0 40px}
+.app{border-radius:28px;padding:28px 22px 0;margin-bottom:20px;overflow:hidden;display:grid;gap:32px;background:var(--s)}
+.toko{--s:#d5f3e4;--c:#065f46}.resto{--s:#fbe6cf;--c:#97500f}.laundry{--s:#dfe7ff;--c:#2449c8}
+.app h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1;letter-spacing:-.025em;margin:0;color:var(--c)}
+.app p{margin:6px 0 0}.app ul{margin:18px 0 24px;padding:0;list-style:none}
+.app li{padding:9px 0;border-top:1px solid color-mix(in srgb,var(--c) 22%,transparent);line-height:1.45}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 26px;border-radius:16px;background:var(--c);color:#fff;font-weight:700;text-decoration:none;text-align:center}
+.app .btn{width:100%}.btn:hover{filter:brightness(.88)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.app .info{font-size:15px;margin-top:12px}.info a{color:var(--c);font-weight:700}
+.alat{position:relative;align-self:end;padding-left:9%}
+.alat img{display:block;height:auto;border:solid var(--ink);background:#fff}
+.tab{width:100%;border-width:8px!important;border-bottom-width:0!important;border-radius:18px 18px 0 0}
+.hp{position:absolute;left:0;bottom:0;width:27%;border-width:5px!important;border-bottom-width:0!important;border-radius:16px 16px 0 0;box-shadow:0 0 0 4px var(--s)}
+section{padding-top:72px}
+section>h2{font-size:clamp(26px,3.6vw,38px);letter-spacing:-.025em;line-height:1.15;margin:0 0 24px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:24px;counter-reset:n}
+ol li{counter-increment:n;padding-top:14px;border-top:3px solid var(--pt)}
+ol li:before{content:counter(n);font-weight:800;font-size:28px;color:var(--pt);display:block;line-height:1.2}
+ol b{display:block}ol span{color:var(--mute);font-size:16px}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:16px 0}details p{margin:0 0 18px;color:var(--mute);max-width:66ch}
+.beli{margin-top:76px;background:var(--pt);color:#fff}
+.beli .w{display:grid;gap:28px;padding-top:44px}
+.beli img{width:100%;max-width:230px;height:380px;object-fit:cover;object-position:top;border-radius:24px 24px 0 0;display:block;order:2;justify-self:center}
+.beli h2{margin:0 0 14px;font-size:clamp(28px,4vw,44px);line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+.beli p{margin:0 0 24px;max-width:48ch}.beli .btn{background:#fff;color:var(--pt)}.beli .nama{margin:24px 0 0}.nama b{display:block;font-size:19px}
+footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;display:grid;gap:12px}footer b{color:var(--ink);font-size:16px}
+.kredit{border:0!important;font-size:13px;padding-bottom:32px}.kredit summary{font-weight:500;color:var(--mute);padding:0 0 8px}.kredit a{color:inherit}
+@media(min-width:860px){
+ .app{grid-template-columns:minmax(0,38fr) minmax(0,62fr);padding:44px 0 0 44px;gap:44px}
+ .app .teks{padding-bottom:44px}.alat{margin-right:-40px}.app .btn{width:auto}
+ ol{grid-template-columns:repeat(4,1fr)}
+ .beli .w{grid-template-columns:290px 1fr;gap:64px;align-items:center}.beli img{order:0;max-width:none;height:485px;align-self:end}.beli .isi{padding-bottom:44px}
+ footer{display:flex;justify-content:space-between}footer div+div{text-align:right}
+}
+@media(max-width:480px){.logo{font-size:16px}.logo img{width:41px;height:28px}.tab{border-width:5px!important}.hp{border-width:4px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="w">
+  <div class="logo"><img src="gambar/logo-pt.png" width="155" height="107" alt="">PT. Karya Solusi Digital</div>
+  <a href="#pasang">Cara pasang</a>
+</header>
+<main>
+<div class="w">
+  <h1>Aplikasi kasir untuk toko, resto, dan laundry.</h1>
+  <p class="lead">Untuk HP dan tablet Android, tetap jalan tanpa internet. Unduh dan coba gratis 7 hari.</p>
+
+  <article class="app toko">
+    <div class="teks"><h2>KasirKu</h2><p>Untuk toko, warung, dan grosir.</p>
+      <ul><li>Cari barang atau pindai barcode dengan kamera</li><li>Harga eceran dan grosir, satuan pcs sampai dus</li><li>Kartu stok, stok opname, dan stok menipis</li><li>Piutang, hutang, dan laporan laba</li></ul>
+      <a class="btn" href="https://github.com/wellidozen85-tech/kasirku-rilis/releases/latest/download/KasirKu.apk">Unduh KasirKu</a>
+      <p class="info">Langsung bisa dicoba, data contoh sudah terisi. Android 7 ke atas, sekitar 25 MB.</p></div>
+    <div class="alat"><img class="tab" src="gambar/toko-tablet.webp" width="1200" height="659" alt="KasirKu di tablet: omzet, laba, dan piutang hari ini"><img class="hp" src="gambar/toko-hp.webp" width="420" height="831" alt="KasirKu di HP: layar kasir dengan foto barang dan keranjang"></div>
+  </article>
+
+  <article class="app resto">
+    <div class="teks"><h2>KasirKu Resto</h2><p>Untuk kafe, rumah makan, dan truk makanan.</p>
+      <ul><li>Denah meja dengan lama duduk dan total pesanan</li><li>Layar dapur untuk pesanan yang masuk</li><li>Tamu memesan sendiri lewat QR di meja</li><li>Resep dan stok bahan baku</li></ul>
+      <a class="btn" href="https://github.com/wellidozen85-tech/kasirku-resto-rilis/releases/latest/download/KasirKu.apk">Unduh KasirKu Resto</a>
+      <p class="info">Langsung bisa dicoba, data contoh sudah terisi. Android 7 ke atas, sekitar 25 MB.</p></div>
+    <div class="alat"><img class="tab" src="gambar/resto-tablet.webp" width="1200" height="659" alt="KasirKu Resto di tablet: penjualan, meja terisi, dan menu terlaris"><img class="hp" src="gambar/resto-hp.webp" width="420" height="831" alt="KasirKu Resto di HP: daftar menu dengan foto"></div>
+  </article>
+
+  <article class="app laundry">
+    <div class="teks"><h2>LaundryKu</h2><p>Untuk laundry kiloan dan satuan.</p>
+      <ul><li>Status cucian dari diterima sampai siap diambil</li><li>Layanan express dan antar-jemput</li><li>Nota lewat WhatsApp atau printer struk</li><li>Diskon member dan laporan laba</li></ul>
+      <a class="btn" id="unduh-laundry" href="https://github.com/wellidozen85-tech/laundryku-releases/releases/download/v1.1.0/LaundryKu-v1.1.0.apk">Unduh LaundryKu</a>
+      <p class="info">Langsung bisa dicoba, data contoh sudah terisi. Android 7 ke atas, sekitar 60 MB.</p></div>
+    <div class="alat"><img class="tab" src="gambar/laundry-tablet.webp" width="1200" height="652" alt="LaundryKu di tablet: pendapatan dan status cucian"><img class="hp" src="gambar/laundry-hp.webp" width="420" height="870" alt="LaundryKu di HP: beranda dengan pendapatan hari ini"></div>
+  </article>
+</div>
+
+<section class="w" id="pasang">
+  <h2>Cara pasang</h2>
+  <ol>
+    <li><b>Unduh</b><span>Buka halaman ini di HP atau tablet Android, lalu ketuk tombol unduh.</span></li>
+    <li><b>Buka filenya</b><span>Ketuk file APK di notifikasi atau folder Unduhan.</span></li>
+    <li><b>Izinkan pemasangan</b><span>Android akan bertanya karena aplikasi ini tidak dari Play Store. Pilih Setelan, lalu izinkan.</span></li>
+    <li><b>Mulai mencoba</b><span>Buka aplikasinya, lalu ketuk “Coba gratis 7 hari”.</span></li>
+  </ol>
+</section>
+<section class="w">
+  <h2>Pertanyaan umum</h2>
+  <details><summary>Apa yang terjadi setelah 7 hari?</summary><p>Aplikasi terkunci sampai diaktifkan. Data yang sudah Anda masukkan tetap tersimpan dan bisa dibuka lagi setelah aktivasi.</p></details>
+  <details><summary>Apakah perlu internet?</summary><p>Tidak untuk mencatat penjualan. Data tersimpan di perangkat Anda. Internet dipakai untuk mengunduh, memperbarui aplikasi, dan mengirim nota lewat WhatsApp.</p></details>
+  <details><summary>Bisa dipakai di beberapa perangkat sekaligus?</summary><p>KasirKu dan KasirKu Resto bisa: satu perangkat menjadi Induk, lalu HP atau tablet lain terhubung lewat Wi-Fi yang sama. Setiap perangkat perlu diaktifkan. LaundryKu dipakai di satu perangkat.</p></details>
+  <details><summary>Bagaimana mengganti data contoh dengan usaha saya?</summary><p>Di KasirKu dan KasirKu Resto, buka Menu, Perangkat &amp; Data, lalu ketuk “Mulai toko baru”. Di LaundryKu, ketuk “Mulai usaha saya” di Beranda.</p></details>
+</section>
+<div class="beli"><div class="w">
+  <img src="gambar/alisa.webp" width="418" height="710" alt="Alisa Adelia Hutasuhut, IT Consultant PT. Karya Solusi Digital">
+  <div class="isi">
+    <h2>Mari bertumbuh dan berkembang bersama melalui teknologi digital.</h2>
+    <p>Bingung memilih aplikasi, atau sudah cocok dan ingin mengaktifkan? Tanyakan ke Alisa.</p>
+    <a class="btn" href="https://wa.me/6283199436682?text=Halo%20Alisa%2C%20saya%20ingin%20bertanya%20tentang%20aplikasi%20kasir.">Chat Alisa di WhatsApp</a>
+    <p class="nama"><b>Alisa Adelia Hutasuhut</b>IT Consultant, 0831-9943-6682</p>
+  </div>
+</div></div>
+</main>
+<footer class="w"><div><b>PT. Karya Solusi Digital</b><br>Your Digital Solutions Partner</div><div>Solusi Digital untuk Masa Depan yang Lebih Baik<br>© 2026</div></footer>
+<details class="w kredit"><summary>Kredit foto</summary><p>Foto contoh di tangkapan layar, dipotong, dari Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ayam_Panggang.jpg">amrufm from Shah Alam, Malaysia</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Ayam_goreng_in_Jakarta.JPG">Midori</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg">Vee Satayamas</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Notebooks.jpg">L.Marie</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_14.jpg">James St. John</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Kecap.jpg">Meutia Chaerani</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Crew_neck_T-shirt.jpg">GlennD09</a> (CC BY 2.0). Foto lain bebas hak cipta.</p></details>
+<script>
+// Nama APK LaundryKu memuat versi: arahkan ke rilis terbaru; bila gagal, tautan di atas tetap berlaku.
+fetch('https://api.github.com/repos/wellidozen85-tech/laundryku-releases/releases/latest').then(r=>r.json()).then(r=>{
+  const a=(r.assets||[]).find(x=>x.name.endsWith('.apk')); if(a) document.getElementById('unduh-laundry').href=a.browser_download_url;
+}).catch(()=>{});
+</script>
+</body></html>
